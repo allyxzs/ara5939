@@ -1,0 +1,33 @@
+{
+ "n": 5939,
+ "name": "Farm Machines & Tools Curator",
+ "function": "Organizer for the rural workshop and parts",
+ "palette": "#7400b8",
+ "layout": "barn",
+ "port": 59390,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  33.0,
+  4.12,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (machine and tool tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"78\" r=\"24\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\"/><circle cx=\"42\" cy=\"78\" r=\"8\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"90\" r=\"13\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\"/><path d=\"M42 54 L62 30 h34 l-6 34\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
